@@ -1,0 +1,21 @@
+# Ignore extensionless compiled binaries (e.g. from WSL g++)
+*
+!*/
+!*.*
+
+# Keep parent build/binary/cache rules active after !*.* negation
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+build/
+output/
+.cph/
+*.prob
+*.log
+*.tmp
+*.bak
+*.swp
